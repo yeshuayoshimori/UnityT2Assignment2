@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 8b3e129f88b535e4abfb70adb69d32e4
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - spawnAction: {instanceID: 0}
+  - pointAction: {instanceID: 0}
+  - mainCamera: {instanceID: 0}
+  - species: {instanceID: 0}
+  - worldGenerator: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

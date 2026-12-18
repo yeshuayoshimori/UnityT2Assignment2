@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23385b43995f82d40bc6623ee78cdd00, type: 3}
+  m_Name: World1
+  m_EditorClassIdentifier: Assembly-CSharp::WorldGenerators
+  width: 32
+  depth: 32
+  scale: 0.1
+  heightMultiplier: 8
+  waterLevel: 3
+  cubePrefab: {fileID: 3144623048444111736, guid: f9212e1f82a9110449571fb3ca0ac38e, type: 3}
+  landMaterial: {fileID: 2100000, guid: 2ff49d17a41a25b4aa063a8f5a5440a9, type: 2}
+  waterMaterial: {fileID: 2100000, guid: 0344e55ce74c89249bff8e892dba7f36, type: 2}
